@@ -1,0 +1,6 @@
+*.class
+.DS_Store
+.env
+target/
+.idea/
+*.log
